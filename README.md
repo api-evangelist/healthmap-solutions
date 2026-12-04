@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Healthmap Solutions provides comprehensive kidney health management solutions, partnering with health plans, providers, and patients to improve outcomes and reduce costs. Their platform offers population health management, kidney and cardiac health programs, care navigation, and advanced analytics, all backed by NCQA accreditation and HITRUST certification. The company emphasizes data-driven care, patient education, and coordinated support to deliver measurable improvements in chronic kidney disease management.
+Healthmap Solutions provides a digital platform focused on improving kidney health management. Their services include patient monitoring, data analytics, and personalized care plans to help individuals manage chronic kidney disease more effectively. The company aims to empower patients and clinicians with actionable insights and streamlined workflows, leveraging modern web technologies and secure data handling practices.
 
-**Areas:** Population Health · Kidney Health Management · Cardiac Health Management · Health Plans · Provider Organizations · Care Navigation · Predictive Analytics
+**Areas:** Population Health · Kidney Care · Cardiac Care · Health Plans · Care Navigation · Predictive Analytics
 
 ## Healthmap Solutions on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for Healthmap Solutions is published on APIs.io rather than 
 
 ### APIs (1)
 
-- [Healthmap Solutions API](https://apis.io/apis/healthmap-solutions/healthmap-solutions-api/) — Healthmap Solutions provides API access to its kidney health management platform, as described on the company website.
+- [Healthmap Solutions API](https://apis.io/apis/healthmap-solutions/healthmap-solutions-api/) — Healthmap Solutions provides API endpoints for kidney health management data and patient monitoring.
 
 ### Published properties
 
@@ -90,7 +90,7 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.healthmapsolutions.com/)
+- [Website](https://www.healthmapsolutions.com)
 - [Terms of service](https://www.healthmapsolutions.com/terms-of-service)
 - [Privacy policy](https://www.healthmapsolutions.com/privacy-policy)
 
